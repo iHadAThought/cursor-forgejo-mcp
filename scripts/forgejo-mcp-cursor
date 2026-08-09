@@ -1,0 +1,42 @@
+#!/bin/zsh
+set -euo pipefail
+
+# Prefer local node; also try fnm if available.
+export PATH="$HOME/.local/node/bin:$PATH"
+if [[ -x "$HOME/.local/bin/fnm" ]] || command -v fnm >/dev/null 2>&1; then
+  eval "$("$(command -v fnm)" env --shell zsh)" 2>/dev/null || true
+fi
+
+ENV_FILE="${FORGEJO_ENV_FILE:-$HOME/.config/forgejo/mcp.env}"
+# Backward-compatible path from older installs
+if [[ ! -f "$ENV_FILE" && -f "$HOME/.config/forgejo-mcp/.env" ]]; then
+  ENV_FILE="$HOME/.config/forgejo-mcp/.env"
+fi
+
+if [[ ! -f "$ENV_FILE" ]]; then
+  echo "Missing Forgejo env file: $ENV_FILE" >&2
+  echo "Copy forgejo-mcp/mcp.env.example to ~/.config/forgejo/mcp.env and set FORGEJO_TOKEN." >&2
+  exit 1
+fi
+
+set -a
+# shellcheck disable=SC1090
+source "$ENV_FILE"
+set +a
+
+: "${FORGEJO_URL:?FORGEJO_URL is required}"
+: "${FORGEJO_TOKEN:?FORGEJO_TOKEN is required}"
+
+if [[ "$FORGEJO_TOKEN" == "replace_me" || -z "$FORGEJO_TOKEN" ]]; then
+  echo "FORGEJO_TOKEN is not set in $ENV_FILE" >&2
+  exit 1
+fi
+
+if ! command -v npx >/dev/null 2>&1; then
+  echo "npx is not on PATH (install Node.js 20+)" >&2
+  exit 1
+fi
+
+# Pin package version; override with FORGEJO_MCP_PACKAGE if needed.
+PACKAGE="${FORGEJO_MCP_PACKAGE:-@ric_/forgejo-mcp@0.1.7}"
+exec npx -y "$PACKAGE"
