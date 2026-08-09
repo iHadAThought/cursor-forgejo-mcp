@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="iHadAThought">
+  <!-- 1:1 plate for marketplace logotype -->
+  <rect width="256" height="256" rx="48" fill="#0F1720"/>
+  <!-- Thought bubble -->
+  <path fill="#E8EEF2" d="M78 86c0-28 24-50 54-50s54 22 54 50c0 20-12 37-30 45l6 28-30-18c-2 .3-4.5.5-7 .5-30 0-47-22-47-55z"/>
+  <!-- Small trailing bubbles -->
+  <circle cx="92" cy="178" r="10" fill="#E8EEF2"/>
+  <circle cx="72" cy="202" r="6" fill="#E8EEF2"/>
+  <!-- Dot of the "i" -->
+  <circle cx="132" cy="92" r="9" fill="#0F1720"/>
+  <!-- Stem of the "i" -->
+  <rect x="124" y="112" width="16" height="42" rx="8" fill="#0F1720"/>
+</svg>
