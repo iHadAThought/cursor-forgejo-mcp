@@ -1,13 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="iHadAThought">
-  <!-- 1:1 plate for marketplace logotype -->
+  <defs>
+    <clipPath id="bubbleClip">
+      <path d="M156 48c28 0 50 20 50 46 0 18-10 34-26 41l8 22-28-14c-1.2.2-2.5.3-3.8.3-28 0-50-21-50-49s22-46 50-46z"/>
+    </clipPath>
+  </defs>
+
+  <!-- 1:1 plate -->
   <rect width="256" height="256" rx="48" fill="#0F1720"/>
+
+  <!-- Thinking "i" -->
+  <circle cx="76" cy="96" r="16" fill="#E8EEF2"/>
+  <rect x="62" y="128" width="28" height="84" rx="14" fill="#E8EEF2"/>
+
+  <!-- Thought trail rising from the i -->
+  <circle cx="112" cy="118" r="5" fill="#E8EEF2"/>
+  <circle cx="130" cy="96" r="8" fill="#E8EEF2"/>
+
   <!-- Thought bubble -->
-  <path fill="#E8EEF2" d="M78 86c0-28 24-50 54-50s54 22 54 50c0 20-12 37-30 45l6 28-30-18c-2 .3-4.5.5-7 .5-30 0-47-22-47-55z"/>
-  <!-- Small trailing bubbles -->
-  <circle cx="92" cy="178" r="10" fill="#E8EEF2"/>
-  <circle cx="72" cy="202" r="6" fill="#E8EEF2"/>
-  <!-- Dot of the "i" -->
-  <circle cx="132" cy="92" r="9" fill="#0F1720"/>
-  <!-- Stem of the "i" -->
-  <rect x="124" y="112" width="16" height="42" rx="8" fill="#0F1720"/>
+  <path
+    fill="#E8EEF2"
+    d="M156 48c28 0 50 20 50 46 0 18-10 34-26 41l8 22-28-14c-1.2.2-2.5.3-3.8.3-28 0-50-21-50-49s22-46 50-46z"
+  />
+
+  <!-- Binary filling the bubble -->
+  <g
+    clip-path="url(#bubbleClip)"
+    fill="#0F1720"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-weight="700"
+    font-size="15"
+    text-anchor="middle"
+  >
+    <text x="168" y="70">1 0 1 0</text>
+    <text x="172" y="88">0 1 1 0 1</text>
+    <text x="166" y="106">1 0 0 1</text>
+    <text x="174" y="124">0 1 0</text>
+  </g>
 </svg>
