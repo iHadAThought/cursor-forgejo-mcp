@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "forgejo": {
+      "command": "npx",
+      "args": ["-y", "@ric_/forgejo-mcp@0.1.7"],
+      "env": {
+        "FORGEJO_URL": "${FORGEJO_URL}",
+        "FORGEJO_TOKEN": "${FORGEJO_TOKEN}"
+      }
+    }
+  }
+}

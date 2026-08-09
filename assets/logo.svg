@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Forgejo MCP">
+  <rect width="64" height="64" rx="14" fill="#1a1f16"/>
+  <path fill="#c4d6a0" d="M18 44V20h6.5c6.2 0 10.2 3.4 10.2 9.1 0 5.8-4 9.2-10.3 9.2H24v5.7H18zm6-10.8h1.8c2.9 0 4.6-1.5 4.6-4.1s-1.7-4-4.6-4H24v8.1z"/>
+  <circle cx="44" cy="24" r="5" fill="none" stroke="#c4d6a0" stroke-width="3"/>
+  <path fill="none" stroke="#c4d6a0" stroke-width="3" stroke-linecap="round" d="M44 29v15M44 36h7"/>
+</svg>
