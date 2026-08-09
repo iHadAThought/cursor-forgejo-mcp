@@ -2,7 +2,7 @@
   "name": "cursor-forgejo-mcp",
   "displayName": "Forgejo MCP",
   "version": "1.0.0",
-  "description": "Connect Cursor to any Forgejo or Gitea instance via MCP (~103 tools for repos, issues, PRs, orgs, and users).",
+  "description": "Unofficial third-party MCP for Forgejo/Gitea (~103 tools for repos, issues, PRs, orgs, and users). Not affiliated with the Forgejo project.",
   "author": {
     "name": "iHadAThought",
     "email": "140212683+iHadAThought@users.noreply.github.com"

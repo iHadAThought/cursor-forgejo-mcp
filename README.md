@@ -2,6 +2,10 @@
 
 Cursor plugin / stdio MCP launcher for any [Forgejo](https://forgejo.org/) or [Gitea](https://gitea.com/) instance, wrapping [`@ric_/forgejo-mcp`](https://www.npmjs.com/package/@ric_/forgejo-mcp) (~103 tools for repos, issues, PRs, orgs, and users).
 
+**Unofficial third-party plugin** — not affiliated with or endorsed by the Forgejo project.
+
+The Forgejo logo in `assets/` is by [Caesar Schinas](https://caesarschinas.com/), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [`assets/ATTRIBUTION.md`](assets/ATTRIBUTION.md).
+
 ## Install from Cursor Marketplace (after listing)
 
 1. Open **Customize → MCPs / Plugins**
